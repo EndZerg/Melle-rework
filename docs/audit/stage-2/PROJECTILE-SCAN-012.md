@@ -1,0 +1,21 @@
+# Projectile source scan 012
+Reference 1a8cebd27ec5615316b78f71973446b5528d2b78. Static lexical extraction; not semantic proof. Class declaration checked. Assignments may be conditional or inherited. Child references include comparisons; owner token does not establish authority. No source changes.
+
+| Symbol | Path | Design IDs | Declared base | Damage assignments | Collision hooks | Immunity/penetration assignments | Projectile type references | Signals |
+|---|---|---|---|---|---|---|---|---|
+| SkytideDragoonHoldout | Projectiles/Melee/SkytideDragoonHoldout.cs | 7.41 | BaseCustomUseStyleProjectile, ILocalizedModType | DamageClass.Melee | Colliding | usesLocalNPCImmunity=true, localNPCHitCooldown=-1 | DragoonBigBolt, DragoonSmallBolt | spawn, damage use, line collision, hit hook |
+| SmokingCometYoyo | Projectiles/Melee/Yoyos/SmokingCometYoyo.cs | 5.12 | ModProjectile | DamageClass.MeleeNoSpeed | Colliding | penetrate=-1, usesLocalNPCImmunity=true, localNPCHitCooldown=15 | — | spawn, net hook, damage use |
+| SolarNeedle | Projectiles/Melee/SolarNeedle.cs | 7.1 | ModProjectile, ILocalizedModType | DamageClass.Melee | Colliding | penetrate=1 | — | line collision, hit hook |
+| SolsticeBeam | Projectiles/Melee/SolsticeBeam.cs | 7.32 | ModProjectile, ILocalizedModType | DamageClass.Melee | — | penetrate=1 | — | hit hook |
+| SoulScythe | Projectiles/Melee/SoulScythe.cs | 6.66 | ModProjectile, ILocalizedModType | DamageClass.Melee | — | penetrate=3, usesLocalNPCImmunity=true, localNPCHitCooldown=30 | SoulScytheExplosion | spawn, owner guard token, damage use, hit hook |
+| SpineOfThanatosProjectile | Projectiles/Melee/SpineOfThanatosProjectile.cs | 8.3 | ModProjectile, ILocalizedModType | DamageClass.MeleeNoSpeed | Colliding | penetrate=-1, usesLocalNPCImmunity=true, localNPCHitCooldown=22 | ThanatosBoom, PrismRay | spawn, owner guard token, damage use, line collision, position override |
+| StarnightLanceProjectile | Projectiles/Melee/Spears/StarnightLanceProjectile.cs | 6.28 | BaseSpearProjectile | DamageClass.Melee | — | penetrate=-1, usesLocalNPCImmunity=true, localNPCHitCooldown=10 | StarnightBeam | spawn, damage use, hit hook |
+| StarofJudgement | Projectiles/Melee/StarofJudgement.cs | 7.17 | ModProjectile, ILocalizedModType | DamageClass.Melee | Colliding | penetrate=2, usesLocalNPCImmunity=true, localNPCHitCooldown=20, localNPCHitCooldown=-1, penetrate=1 | — | hit hook |
+| StarofOrder | Projectiles/Melee/StarofOrder.cs | 7.18 | ModProjectile, ILocalizedModType | DamageClass.Melee | Colliding | penetrate=4, usesLocalNPCImmunity=true, localNPCHitCooldown=7 | — | hit hook |
+| StellarContemptHammer | Projectiles/Melee/StellarContemptHammer.cs | 7.9 | ModProjectile, ILocalizedModType | DamageClass.MeleeNoSpeed | — | penetrate=-1, usesLocalNPCImmunity=true, localNPCHitCooldown=120 | StellarContemptEcho | spawn, owner guard token, damage use, hit hook |
+| StellarStrikerHoldout | Projectiles/Melee/StellarStrikerHoldout.cs | 7.3 | BaseCustomUseStyleProjectile, ILocalizedModType | TrueMeleeDamageClass.Instance | — | usesLocalNPCImmunity=true, localNPCHitCooldown=-1 | StellarStrikerMeteor | spawn, damage use, hit hook |
+| StormBeam | Projectiles/Melee/StormBeam.cs | 6.19 | ModProjectile, ILocalizedModType | DamageClass.Melee | — | penetrate=1 | — | hit hook |
+| StormRulerProj | Projectiles/Melee/StormRulerProj.cs | 6.67 | ModProjectile, ILocalizedModType | DamageClass.Melee | — | penetrate=1 | StormMark | spawn, owner guard token, damage use, hit hook |
+| StreamGougeProj | Projectiles/Melee/Spears/StreamGougeProj.cs | 7.59 | ModProjectile | DamageClass.Melee | — | penetrate=-1, usesLocalNPCImmunity=true, localNPCHitCooldown=Projectile.MaxUpdates * 13 | StreamGougePortal | spawn, owner guard token, net hook, damage use, position override, hit hook |
+| StygianShieldAttack | Projectiles/Melee/StygianShieldAttack.cs | 6.43 | ModProjectile, ILocalizedModType | TrueMeleeNoSpeedDamageClass.Instance | Colliding, CanDamage | penetrate=-1, usesLocalNPCImmunity=true, localNPCHitCooldown=-1 | — | damage use, position override, hit hook |
+| StygianShieldThrown | Projectiles/Melee/StygianShieldThrown.cs | 6.43 | ModProjectile, ILocalizedModType | DamageClass.MeleeNoSpeed | — | penetrate=-1, usesLocalNPCImmunity=true, localNPCHitCooldown=-1 | — | damage use, hit hook |
