@@ -1,0 +1,7 @@
+# Stage 3 — progression and item routing scan 012
+Reference 1a8cebd27ec5615316b78f71973446b5528d2b78. Static source extraction. Recipe calls include conditions, alternatives and custom recipes; material availability and external drops/shops not established by this table. Hooks and dynamic routing are lexical evidence, not execution paths. Full source linked in reference catalog. No gameplay changes.
+
+| ID | Weapon | Base | Recipe / acquisition declarations | Rarity/defaults | Item hooks | Dynamic routing signals |
+|---|---|---|---|---|---|---|
+| 8.10 | Triactis' True Paladinian Mage-Hammer of Might | ModItem, ILocalizedModType | L41 CreateRecipe().; L42 AddIngredient<GalaxySmasher>().; L43 AddIngredient<ShadowspecBar>(5).; L44 AddIngredient<LifeAlloy>(5).; L45 AddTile<DraedonsForge>().; L46 Register(); | L35 Item.rare = ModContent.RarityType<HotPink>(); | — | L31 Item.shoot = ModContent.ProjectileType<TriactisHammerProj>(); |
+| 8.11 | Ozzathoth | ModItem, ILocalizedModType | L55 CreateRecipe().; L56 AddIngredient(ItemID.Terrarian).; L57 AddIngredient<ShadowspecBar>(5).; L58 AddIngredient<CoreofCalamity>(2).; L59 AddTile<DraedonsForge>().; L60 Register(); | L48 Item.rare = ModContent.RarityType<HotPink>(); | — | L44 Item.shoot = ModContent.ProjectileType<OzzathothYoyo>(); |
