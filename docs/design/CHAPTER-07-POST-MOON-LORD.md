@@ -1,5 +1,6 @@
-# Chapter 7 — Calamity Post-Moon Lord consolidated
-All 56 submitted selections approved. Detailed designs for 45 entries recovered; 11 (7.46–7.56) have exact user selections but missing original proposal text. Do not invent details or implement these entries until recovered. This is a concept index, not a verified version-specific inventory. Endgame split: weapons requiring defeat of either Exo Mechs or Supreme Calamitas go to chapter 8; verify progression and aliases against selected release, reconcile overlaps explicitly.
+# Chapter 7 — consolidated approved Post-Moon Lord concept
+
+All 59 submitted designs approved; previously missing 7.46–7.56 details restored from original proposals. Inventory completeness and progression remain subject to target-release audit. Endgame split: weapons requiring defeat of Exo Mechs or Supreme Calamitas go to chapter 8; verify progression and aliases.
 
 | ID | Weapon | Selection | Approved concept | Category |
 |---|---|---|---|---|
@@ -48,24 +49,28 @@ All 56 submitted selections approved. Detailed designs for 45 entries recovered;
 | 7.43 | Lacerator | A | Preserve original blood saw and orbs. | Standard 1.00x |
 | 7.44 | The Obliterator | A | Preserve Dimensional Drive and counterweight interaction. | Standard 1.00x |
 | 7.45 | The Oracle | A | Preserve original growing aura and orbs. | Standard 1.00x |
-| 7.46 | Cosmic Discharge | A | Exact prior proposal text unavailable; user selection recorded verbatim, recover before implementation. | Pending recovery |
-| 7.47 | Crescent Moon | A | Exact prior proposal text unavailable; user selection recorded verbatim, recover before implementation. | Pending recovery |
-| 7.48 | Dragon Pow | A | Exact prior proposal text unavailable; user selection recorded verbatim, recover before implementation. | Pending recovery |
-| 7.49 | Pulse Dragon | A | Exact prior proposal text unavailable; user selection recorded verbatim, recover before implementation. | Pending recovery |
-| 7.50 | Rem's Revenge | A | Exact prior proposal text unavailable; user selection recorded verbatim, recover before implementation. | Pending recovery |
-| 7.51 | Empyrean Knives | B | Exact prior proposal text unavailable; user selection recorded verbatim, recover before implementation. | Pending recovery |
-| 7.52 | Insidious Impaler | B | Exact prior proposal text unavailable; user selection recorded verbatim, recover before implementation. | Pending recovery |
-| 7.53 | Scourge of the Cosmos | A | Exact prior proposal text unavailable; user selection recorded verbatim, recover before implementation. | Pending recovery |
-| 7.54 | Seeking Scorcher | B | Exact prior proposal text unavailable; user selection recorded verbatim, recover before implementation. | Pending recovery |
-| 7.55 | The Burning Sky | B | Exact prior proposal text unavailable; user selection recorded verbatim, recover before implementation. | Pending recovery |
-| 7.56 | Prismatic Breaker | A | Exact prior proposal text unavailable; user selection recorded verbatim, recover before implementation. | Pending recovery |
+| 7.46 | Cosmic Discharge | A | Preserve chain blade, ice explosions and Cosmic Freeze; size scales reach, hitbox and associated explosions. | Extended 1.40x |
+| 7.47 | Crescent Moon | A | Preserve original Starburst, rotation, throw and explosion; preserve shared Starburst with Galileo Gladius. | Standard 1.00x |
+| 7.48 | Dragon Pow | A | Preserve dragon head, sparks and secondary X-shaped attacks. | Standard 1.00x |
+| 7.49 | Pulse Dragon | A | Preserve dual electric whips, technological mechanics and original energy consumption; size and speed bonus 100%. | Extended 1.40x |
+| 7.50 | Rem's Revenge | A | Preserve rotation, throwing, blood explosions and enemy defense debuffs. | Standard 1.00x |
+| 7.51 | Empyrean Knives | B | Empyrean Assault: rapid contact combo with lifesteal and original alternate knife throw; shared lifesteal restrictions; no recursive healing. | Hybrid 1.20x |
+| 7.52 | Insidious Impaler | B | Insidious Thrust: add contact thrusts and preserve original alternate harpoon throw; contact size 100%, speed bonus 50%, original throw timing. | Thrust 1.40x |
+| 7.53 | Scourge of the Cosmos | A | Preserve original throw, bounces and cosmic worms. | Standard 1.00x |
+| 7.54 | Seeking Scorcher | B | Crystalline Cleaver: heavy contact combos and original alternate axe throw; preserve crystal mechanics and interactions. | Hybrid 1.20x |
+| 7.55 | The Burning Sky | B | Armageddon Blade: fiery heavy contact sword combo on left click; original meteor shower on right click. | Hybrid 1.20x |
+| 7.56 | Prismatic Breaker | A | Preserve original Melee/Ranged dual class and both modes; do not grant true melee bonuses merely because of hybrid damage class. | Standard 1.00x |
+| 7.57 | Phaseslayer | A | Preserve original laser blade and unique directional control. | Hybrid True Melee 1.20x |
+| 7.58 | Phosphorescent Gauntlet | A | Preserve original offensive dash and contact fist attack. | Pure True Melee 1.55x |
+| 7.59 | Stream Gouge | A | Preserve original portal mechanics and animations, including independent spear copies. Size 100%, attack speed bonus 50%. | Hybrid True Melee 1.20x |
 
-## Integration
-Chapter 2 applies: Pure 1.55x, Extended 1.40x, Hybrid 1.20x, Thrust 1.40x, Standard 1.00x; one category multiplier, no global physical weapon-type damage multiplier; relevant true melee size scaling 100%, spear speed bonus 50%. Preserve existing modified Koishi framework and functional animations; preserve unique Calamity animations where appropriate. No Parry/Counter Attack. Galaxia forms pending classification. No implementation or Codex. Original descriptions and numeric examples require target-version verification.
+Chapter 2 applies: single category multiplier, no global weapon-type damage multiplier, relevant true melee size scaling 100%, spear attack-speed bonus efficiency 50%. Preserve the existing modified Koishi animation foundation, functional animations and unique weapon animations as appropriate. No Parry/Counter Attack. Original descriptions, names, progression and numeric examples require target-version validation; reconcile discrepancies explicitly without silently altering approved choices. Concept only, no implementation or Codex.
 
 ## Approval trace
-- [CHAPTER-07-POST-MOON-LORD-01-10.md](CHAPTER-07-POST-MOON-LORD-01-10.md)
-- [CHAPTER-07-POST-MOON-LORD-11-20.md](CHAPTER-07-POST-MOON-LORD-11-20.md)
-- [CHAPTER-07-POST-MOON-LORD-21-30.md](CHAPTER-07-POST-MOON-LORD-21-30.md)
-- [CHAPTER-07-POST-MOON-LORD-31-39.md](CHAPTER-07-POST-MOON-LORD-31-39.md)
-- [CHAPTER-07-POST-MOON-LORD-40-56.md](CHAPTER-07-POST-MOON-LORD-40-56.md)
+- [Batch 01-10](CHAPTER-07-POST-MOON-LORD-01-10.md)
+- [Batch 11-20](CHAPTER-07-POST-MOON-LORD-11-20.md)
+- [Batch 21-30](CHAPTER-07-POST-MOON-LORD-21-30.md)
+- [Batch 31-39](CHAPTER-07-POST-MOON-LORD-31-39.md)
+- [Batch 40-56](CHAPTER-07-POST-MOON-LORD-40-56.md)
+- [Batch 57-59](CHAPTER-07-POST-MOON-LORD-57-59.md)
+Galaxia forms pending individual classification.
