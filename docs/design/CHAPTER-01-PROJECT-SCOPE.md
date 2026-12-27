@@ -1,0 +1,12 @@
+# Chapter 1 — Project Scope (consolidated)
+Status: consolidation of explicitly approved decisions from Stage 0 and Chapters 2, 4, 9–15. Not a blanket approval of historical unapproved Chapter 1 proposals. Authority: Chapter 14, Chapter 15 and the final design specification. Concept only.
+
+1. Melee RW is an independent melee-only Terraria/tModLoader mod derived from the user's modified Koishi Visual Bugfix 1.5.1.1 project. Preserve the original project unchanged. No runtime dependency on original Koishi, VFX+ or Terraria Unfiltered.
+2. Calamity is optional, automatically detected; the mod operates without it. Integrate the individually approved Calamity weapon catalog using existing Koishi infrastructure. No automatic rework of other mods' weapons.
+3. Preserve existing working melee animations, combos, timings, per-hit coefficients, abilities, controls, configuration, UI and visual quality. Allowed changes in the derived implementation: visual bug fixes, approved True Melee integration, explicitly approved Parry/Counter Attack replacements, and minimal technical adaptation needed for independence and compatibility. No broad original weapon rebalance or engine rewrite.
+4. Preserve unrelated native Terraria and Calamity systems: armor, accessories, bosses, NPCs, difficulties, progression, recipes, world generation, other classes, Rage/Adrenaline. No custom armor attacks, global stamina, global DPS cap or new difficulty.
+5. The two previously approved Vanilla replacements remain binding; additional affected existing weapons require individual approval. No Parry/Counter Attack in reworked Calamity weapons. Native defensive accessories and unrelated dodge/shields remain.
+6. All 176 submitted Calamity designs approved, subject to version-specific inventory and source verification. Native abilities retained when individually approved. New animation only when required. Do not equate approved design counts with implemented weapon coverage.
+7. Approved category/stat rules in Chapter 2; configuration in Chapter 12; compatibility in Chapter 13; precedence and resolved scope in Chapter 14; one coordinated full-scope development effort with internal validation milestones in Chapter 15.
+8. User reports permission from Koishi author. Document exact scope, attribution and third-party rights before distributing source/assets; keep baseline private/local until cleared.
+9. Design phase only. No implementation or Codex authorized by design closure. Exact modified source, versions and runtime validation pending.
